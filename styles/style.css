@@ -1,6 +1,6 @@
 :root {
   --bg-color: #f5f7fb;
-  --surface-color: #ffffff;
+  --surface-color: #fff;
   --primary-color: #0f4c81;
   --primary-dark: #093154;
   --accent-color: #f4b400;
@@ -309,7 +309,7 @@ th {
   margin: 0;
 }
 
-@media (max-width: 820px) {
+@media (width <= 820px) {
   .navbar {
     align-items: flex-start;
     flex-direction: column;

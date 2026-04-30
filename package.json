@@ -1,0 +1,20 @@
+{
+  "name": "uni-notice-board",
+  "version": "1.0.0",
+  "description": "University Digital Notice Board static website with GitHub Actions CI/CD and Docker.",
+  "private": true,
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel src/index.html --open",
+    "lint:html": "htmlhint \"src/**/*.html\"",
+    "lint:css": "stylelint \"styles/**/*.css\"",
+    "build": "parcel build src/index.html src/notices.html src/exams.html src/admissions.html src/contact.html --dist-dir dist --public-url ./",
+    "verify": "npm run lint:html && npm run lint:css && npm run build"
+  },
+  "devDependencies": {
+    "htmlhint": "latest",
+    "parcel": "latest",
+    "stylelint": "latest",
+    "stylelint-config-standard": "latest"
+  }
+}

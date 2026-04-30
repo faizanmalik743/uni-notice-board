@@ -1,0 +1,9 @@
+node_modules
+dist
+.parcel-cache
+.git
+.github
+screenshots
+README.md
+npm-debug.log*
+.env
